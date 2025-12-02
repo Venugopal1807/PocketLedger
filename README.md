@@ -49,7 +49,7 @@ The client runs on Port 5173.
 
 Open a new terminal window.
 
-Navigate to the client directory and install dependencies:
+**Navigate to the client directory and install dependencies:**
 
 cd client, and then
 npm install
