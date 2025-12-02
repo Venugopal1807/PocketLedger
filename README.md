@@ -32,7 +32,7 @@ Open a terminal in the root folder.
 
 **Navigate to the server directory and install dependencies:**
 
-cd server
+cd server, and then
 npm install
 
 
@@ -51,7 +51,7 @@ Open a new terminal window.
 
 Navigate to the client directory and install dependencies:
 
-cd client
+cd client, and then
 npm install
 
 
@@ -66,7 +66,7 @@ Open the link shown in the terminal (example http://localhost:5173) in your brow
 
 **Login:** Enter any username (example "Akhilesh"). No password is required.
 
-Create a Group: Click the + New button and give your group a name (e.g., "Goa Trip").
+Create a Group: Click the + New button and give your group a name (example "Goa Trip").
 
 **Add Expenses:**
 
